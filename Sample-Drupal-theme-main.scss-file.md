@@ -1,3 +1,4 @@
+```
 // Include Foundation
 @import '../design-system/it-osu-pl-drupal/_settings.scss';
 @import '../node_modules/foundation-sites/scss/foundation';
@@ -23,3 +24,4 @@
 
 // Temporary fixes.
 @import 'hacks';
+```
